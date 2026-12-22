@@ -7,7 +7,7 @@ export const PERSONAL_INFO = {
   linkedin: "https://linkedin.com/in/aniket-mandal-09227a238",
   github: "https://github.com/Aniket2mandal",
   summary:
-    "Backend Developer with 2+ years of experience specializing in Java, Spring Boot, microservices architecture, and RESTful APIs. Building scalable, high-performance systems with secure JWT authentication and optimized databases.",
+    "Backend Developer with 2+ years of experience specializing in Java, Spring Boot, and RESTful APIs. Building scalable, high-performance systems with secure JWT authentication and optimized databases.",
 };
 
 export const SKILLS = [
