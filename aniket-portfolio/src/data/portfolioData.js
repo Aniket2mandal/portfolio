@@ -87,7 +87,7 @@ export const PROJECTS = [
       "Full-stack platform handling appointments, medical records, JWT authentication, automated email alerts, AI-driven doctor recommendations, and doctor onboarding.",
     tags: ["Spring Boot", "React", "PostgreSQL", "JWT"],
     github: "https://github.com/Aniket2mandal", // Replace with exact repo URL
-    liveDemo: "https://docmate.vercel.app", // Replace with exact live URL or remove line if none
+    liveDemo: "https://docmate-frontend-seven.vercel.app/", // Replace with exact live URL or remove line if none
   },
   {
     title: "Blood Management System",
